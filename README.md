@@ -1,5 +1,7 @@
 # Piko 中文补丁
 
+[![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-blue.svg)](LICENSE)
+
 当前版本 **X3.74.0**，基于上游 v3.74.0，目标为 **X 12.40.1-prod.01**。本版含 560 条本地化资源。
 
 版本名与上游保持一致并加 `X` 前缀，例如上游 `v3.74.0` 对应 `X3.74.0`。
@@ -67,3 +69,5 @@ https://raw.githubusercontent.com/YongkeDet/Piko/main/patches-bundle.json
 构建脚本基于 [crimera/piko-newx](https://github.com/crimera/piko-newx)，补丁源码来自 [crimera/piko 的 x-lite 分支](https://github.com/crimera/piko/tree/x-lite)，由 Morphe 提供补丁工具。
 
 X.26.10 的原生批量下载控制器、分页状态机、宿主关系解析和原始媒体快照机制改编自 [YongkeDet/piko-custom](https://github.com/YongkeDet/piko-custom/tree/006e9a547e7606935242f08f1b0c65702a2d0c3a) 的同名实现，再整合本仓库的无新增保护、下载选项及原有 Piko 界面。覆盖源码与原项目许可证声明保持一致，来源和修改范围详见整合记录。
+
+本仓库遵循 [GNU General Public License v3.0](LICENSE)。
